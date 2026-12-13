@@ -1,0 +1,233 @@
+:root {
+  --verde-lima: #A3D95B;
+  --verde-oliva: #76B947;
+  --azul-profundo: #0B192C;
+  --azul-marino: #14284B;
+  --blanco: #FFFFFF;
+  --fondo-suave: #F3F6F5;
+  --texto: #1E293B;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: var(--texto);
+  background-color: var(--blanco);
+  line-height: 1.6;
+}
+
+h1, h2, h3, .brand-name {
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+}
+
+/* Header */
+.site-header {
+  background-color: var(--azul-profundo);
+  color: var(--blanco);
+  padding: 14px 6%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 3px solid var(--verde-lima);
+}
+
+.brand-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-box img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.nav-menu a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.nav-menu a:hover {
+  color: var(--verde-lima);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--azul-profundo) 0%, var(--azul-marino) 65%, #1D4E38 100%);
+  color: var(--blanco);
+  padding: 56px 6%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 36px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+  line-height: 1.08;
+  margin-bottom: 16px;
+}
+
+.hero h1 span {
+  color: var(--verde-lima);
+}
+
+.hero p {
+  color: #E2E8F0;
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--verde-lima);
+  color: var(--azul-profundo);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 0.88rem;
+  text-decoration: none;
+  padding: 13px 24px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+.btn-primary:hover {
+  background-color: var(--verde-oliva);
+  color: var(--blanco);
+}
+
+.hero-visual img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* Secciones */
+.section {
+  padding: 60px 6%;
+}
+
+.section-alt {
+  background-color: var(--fondo-suave);
+}
+
+.section-title {
+  max-width: 740px;
+  margin-bottom: 34px;
+}
+
+.section-title h2 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  color: var(--azul-profundo);
+  margin-bottom: 8px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--blanco);
+  border-radius: 10px;
+  padding: 20px;
+  border-top: 4px solid var(--verde-oliva);
+  box-shadow: 0 4px 16px rgba(11, 25, 44, 0.07);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  font-size: 1.05rem;
+  color: var(--azul-profundo);
+  margin-bottom: 8px;
+}
+
+/* Multimedia */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+}
+
+.media-card {
+  background: var(--blanco);
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 0 4px 16px rgba(11, 25, 44, 0.07);
+}
+
+.media-card h3 {
+  color: var(--azul-profundo);
+  margin-bottom: 8px;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin-top: 14px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.media-card > img {
+  width: 100%;
+  margin-top: 14px;
+  border-radius: 8px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--azul-profundo);
+  color: var(--blanco);
+  text-align: center;
+  padding: 32px 6%;
+  font-size: 0.9rem;
+}
